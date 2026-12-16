@@ -1,21 +1,140 @@
-MIT License
+# MOTOALERTO Reciprocal Non-Commercial Software License (MRNCSL)
+**Version 1.0 — 2026**
 
-Copyright (c) 2026 [Copyright Holder / Project Contributors]
+Copyright (c) 2026 [Josh Nathaniel Arcilla, Cloiez Veniz Belmonte, Hazel Rose De Guzman, Jerome Lagarde]
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights reserved, subject to the permissions expressly granted below.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 1. Definitions
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+For the purposes of this License:
+
+**1.1. Software** refers to the original software, source code, firmware, documentation, associated files, and other materials distributed under this License.
+
+**1.2. Contributor** refers to any individual or entity that contributes original code, modifications, documentation, or other materials to the Software.
+
+**1.3. Derivative Work** refers to any modification, adaptation, translation, enhancement, or work based upon the original Software.
+
+**1.4. Non-Commercial Use** refers to use primarily intended for purposes other than commercial advantage or monetary compensation, including personal, educational, academic, and non-commercial research activities.
+
+**1.5. Commercial Use** refers to the use, distribution, integration, sublicensing, licensing, or exploitation of the Software or its Derivative Works for commercial advantage, monetary compensation, or business purposes.
+
+**1.6. Source Code** refers to the preferred form of the Software for making modifications, including relevant source files and build instructions.
+
+## 2. Grant of Permissions
+
+Subject to compliance with this License, the Copyright Holder grants every recipient a worldwide, non-exclusive, royalty-free, non-transferable permission to:
+
+a. Use the Software for Non-Commercial purposes.
+
+b. Study and inspect the Software's source code.
+
+c. Modify, adapt, and create Derivative Works.
+
+d. Reproduce and redistribute original or modified versions of the Software.
+
+e. Incorporate the Software into other non-commercial projects, provided that the requirements of this License are satisfied.
+
+These permissions do not constitute a transfer of copyright ownership.
+
+## 3. Non-Commercial Restriction
+
+3.1. The Software and its Derivative Works shall not be used for Commercial purposes without prior written authorization from the Copyright Holder.
+
+3.2. No recipient may sell, sublicense, commercially distribute, commercially exploit, or otherwise monetize the Software or its Derivative Works without explicit written permission.
+
+3.3. Commercial use includes, but is not limited to:
+
+- Incorporating the Software into commercial products or services.
+- Selling the Software or modified versions thereof.
+- Offering paid access to functionality derived from the Software.
+- Using the Software as part of a commercial product or service offered to customers.
+- Licensing the Software or its Derivative Works for monetary compensation.
+
+3.4. Non-Commercial use does not automatically become Commercial use merely because the recipient operates an organization. However, use directly supporting a commercial business activity requires authorization under this License.
+
+## 4. Reciprocal Open-Source Requirement
+
+4.1. Any recipient who modifies, adapts, or creates a Derivative Work and subsequently distributes or makes that Derivative Work available to others must:
+
+a. Make the complete corresponding Source Code of the Derivative Work available.
+
+b. Distribute the Derivative Work under this same License, including its non-commercial restrictions.
+
+c. Preserve the original copyright notices, attribution statements, and applicable license notices.
+
+d. Clearly identify modifications made to the original Software.
+
+e. Ensure that recipients receive the same permissions and obligations established by this License.
+
+4.2. Recipients shall not impose additional restrictions that prevent subsequent recipients from exercising the permissions granted under this License.
+
+4.3. Private modifications that are neither distributed nor made available to others are not subject to a separate publication requirement.
+
+4.4. No recipient may distribute a closed-source or proprietary Derivative Work under this License.
+
+## 5. Attribution and Copyright Preservation
+
+5.1. All redistributed copies or substantial portions of the Software must retain:
+
+- The original copyright notice.
+- A copy of this License.
+- Appropriate attribution to the original authors and contributors.
+
+5.2. Modifications must not misrepresent the original authorship of the Software.
+
+5.3. Recipients may acknowledge their own contributions, provided that such acknowledgment does not imply ownership of the original Software.
+
+## 6. Commercial Licensing Exceptions
+
+6.1. The Copyright Holder retains the right to grant separate commercial licenses to individuals, organizations, and legal entities.
+
+6.2. Commercial permissions must be obtained through explicit written authorization from the Copyright Holder or an authorized representative.
+
+6.3. Any separate commercial agreement shall be governed by its own expressly agreed terms.
+
+6.4. Nothing in this License obligates the Copyright Holder to grant commercial permissions.
+
+## 7. Intellectual Property Rights
+
+7.1. All copyrights and other intellectual property rights belonging to the original Software remain with their respective owners.
+
+7.2. This License does not grant ownership of trademarks, logos, patents, or other intellectual property rights except for the permissions expressly stated herein.
+
+7.3. Contributions remain subject to the ownership rights of their respective authors, subject to the licensing obligations established in Section 4.
+
+## 8. Termination
+
+8.1. Any violation of this License automatically terminates the permissions granted to the violating recipient, subject to applicable law.
+
+8.2. Permissions may be reinstated upon correction of the violation and, where applicable, authorization from the Copyright Holder.
+
+8.3. Termination does not affect the rights of recipients who have independently complied with this License.
+
+## 9. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+THE AUTHORS AND COPYRIGHT HOLDERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 10. Governing Law
+
+This License shall be interpreted in accordance with the laws of the Republic of the Philippines, including applicable provisions of Republic Act No. 8293, otherwise known as the Intellectual Property Code of the Philippines, as amended.
+
+Any disputes arising from this License shall be resolved in accordance with applicable Philippine laws and regulations.
+
+## 11. Acceptance of Terms
+
+By exercising any of the permissions granted under this License, the recipient acknowledges and agrees to comply with its terms and conditions.
+
+If the recipient does not agree to these terms, they must refrain from exercising the permissions granted by this License.
+
+---
+
+**End of License**
+
+Project: MOTOALERTO  
+License: MOTOALERTO Reciprocal Non-Commercial Software License  
+Version: 1.0  
+Copyright Year: 2026  
+Copyright Holder: [Insert Copyright Holder]
