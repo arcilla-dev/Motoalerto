@@ -5,7 +5,7 @@ The `build/` directory is excluded from version control because it contains gene
 After cloning the repository, configure and build the project using ESP-IDF:
 
 ```bash
-idf.py set-target esp32s3
+idf.py set-target esp32
 idf.py build
 ```
 
@@ -24,6 +24,9 @@ idf.py monitor
 ```
 
 **Prerequisites:**
-- ESP-IDF v6.1
-- CMake and Ninja (provided through the ESP-IDF environment)
-- ESP32-S3 development board
+- [ESP-IDF v6.1](https://docs.espressif.com/projects/esp-idf/en/v6.1/esp32/get-started/index.html) (includes the toolchain, CMake and Ninja)
+- ESP32 development board
+- 3.5" 320x480 ILI9488 SPI display
+- USB data cable
+
+For wiring, see the schematics in [`hardware/`](hardware/).
