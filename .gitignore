@@ -9,7 +9,8 @@ __pycache__/
 *.pyc
 
 # IDE settings
-.vscode/
+.vscode/*
+!.vscode/c_cpp_properties.json
 .idea/
 
 # OS-generated files

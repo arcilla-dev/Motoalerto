@@ -90,4 +90,4 @@ Motoalerto follows an event-driven reporting approach.
 
 ## License
 
-See the `LICENSE` file for licensing information.
+See the `LICENSE` file for licensing information.ard

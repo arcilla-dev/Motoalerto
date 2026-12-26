@@ -1,15 +1,26 @@
+#include <inttypes.h>
 #include <stdint.h>
 
+#include "esp_log.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+
+#include "fdc2214.h"
 #include "ili9488.h"
+
+static const char *TAG = "motoalerto";
 
 /* ---------- board wiring ---------- */
 #define TFT_CS    GPIO_NUM_5
 #define TFT_DC    GPIO_NUM_16
 #define TFT_RST   GPIO_NUM_17
-#define TFT_LED   GPIO_NUM_22
+#define TFT_LED   GPIO_NUM_25   /* moved off GPIO_NUM_22 (conflicts with FDC_SCL) */
 #define TFT_SCK   GPIO_NUM_18
 #define TFT_MISO  GPIO_NUM_19
 #define TFT_MOSI  GPIO_NUM_23
+
+#define FDC_SDA   GPIO_NUM_21
+#define FDC_SCL   GPIO_NUM_22
 
 /* ---------- colours (RGB565) ---------- */
 #define BG_COLOR  0x18E3    /* dark grey */
@@ -83,7 +94,34 @@ void app_main(void)
     draw_smiley((ILI9488_WIDTH - ART_SIZE * ART_SCALE) / 2,
                 (ILI9488_HEIGHT - ART_SIZE * ART_SCALE) / 2);
 
-    /* To show your own Image2Lcd picture instead:
-     * ESP_ERROR_CHECK(ili9488_draw_image565(0, 0, 40, 40, gImage_myPicture));
-     */
+    const fdc2214_config_t fdc = {
+        .port = I2C_NUM_0,
+        .sda = FDC_SDA,
+        .scl = FDC_SCL,
+        .addr = FDC2214_ADDR_LOW,   /* 0x2A (ADDR=GND); use FDC2214_ADDR_HIGH if ADDR=3V3 */
+        .clock_hz = 400000,
+        .f_ref_hz = 40e6,           /* set ~43e6 if use_ext_osc = false */
+        .l_henry = 18e-6,           /* change to match your tank coil */
+        .use_ext_osc = true,        /* false if module has no 40 MHz oscillator */
+    };
+
+    if (fdc2214_init(&fdc) != ESP_OK) {
+        ESP_LOGE(TAG, "FDC2214 not found - check wiring, SD=GND, and ADDR pin.");
+        return;
+    }
+    ESP_LOGI(TAG, "FDC2214 init OK");
+
+    fdc2214_reading_t sample;
+    while (1) {
+        if (fdc2214_read_ch0(&sample) == ESP_OK) {
+            ESP_LOGI(TAG, "raw=%" PRIu32 "  f=%.4f MHz  C=%.2f pF  err=0x%X",
+                     sample.raw,
+                     sample.freq_hz / 1e6,
+                     sample.cap_pf,
+                     sample.err_flags);
+        } else {
+            ESP_LOGW(TAG, "FDC2214 read failed");
+        }
+        vTaskDelay(pdMS_TO_TICKS(200));
+    }
 }
