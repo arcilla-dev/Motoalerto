@@ -1,0 +1,48 @@
+folder,filename,width,height,format,bytes,description
+UI,HOME.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,HOME.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,HOME.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,OILMENU.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,OILMENU.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,OILMENU.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,READ_PRM.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,READ_PRM.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,READ_PRM.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,READ_VIS.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,READ_VIS.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,READ_VIS.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,READ_TMP.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,READ_TMP.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,READ_TMP.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,SEQ_1.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,SEQ_1.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,SEQ_1.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,SEQ_2.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,SEQ_2.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,SEQ_2.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,SEQ_3.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,SEQ_3.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,SEQ_3.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,DONE_PRM.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,DONE_PRM.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,DONE_PRM.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,DONE_VIS.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,DONE_VIS.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,DONE_VIS.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,DONE_TMP.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,DONE_TMP.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,DONE_TMP.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+UI,DONE_ALL.BMP,480,320,24-bit BMP (BI_RGB),460854,Daylight clean UI screen
+WIRE,DONE_ALL.BMP,480,320,24-bit BMP (BI_RGB),460854,Blueprint wireframe screen
+RGB565,DONE_ALL.BIN,480,320,Raw RGB565 LE,307200,"Fast-load raw screen (307,200 B)"
+ICONS,IC_OIL.BMP,58,58,24-bit BMP (BI_RGB),10262,Oil quality icon (active card)
+ICONS,IC_VIB.BMP,58,58,24-bit BMP (BI_RGB),10262,Vibration icon (disabled greyed card)
+ICONS,IC_POL.BMP,58,58,24-bit BMP (BI_RGB),10262,Pollution icon (disabled greyed card)
+ICONS,IC_PRM.BMP,46,46,24-bit BMP (BI_RGB),6494,Permittivity icon (oil menu / white bg)
+ICONS,IC_VIS.BMP,46,46,24-bit BMP (BI_RGB),6494,Viscosity icon (oil menu / white bg)
+ICONS,IC_TMP.BMP,46,46,24-bit BMP (BI_RGB),6494,Temperature icon (oil menu / white bg)
+ICONS,IC_SEQ.BMP,46,46,24-bit BMP (BI_RGB),6494,Sequence 3-step icon (Read All tint bg)
+ICONS,IC_BACK.BMP,24,24,24-bit BMP (BI_RGB),1782,Back chevron icon (white bg)
+ICONS,IC_HOME.BMP,24,24,24-bit BMP (BI_RGB),1782,Home icon (dark slate #0F172A btn bg)
+ICONS,IC_RPT.BMP,24,24,24-bit BMP (BI_RGB),1782,Repeat/Measure Again icon (white bg)
+ICONS,IC_CHK.BMP,24,24,24-bit BMP (BI_RGB),1782,Neutral completion check badge (white bg)
